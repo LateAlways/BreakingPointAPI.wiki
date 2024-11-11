@@ -2,7 +2,7 @@
 The animation API contains all functions related to animating the local player. (Knife animations)
 
 ## play
-> Plays an animation that was loaded. (Usually only: "raise", "stab1", "stab2", "stab3")
+> Plays an animation that was loaded. (Usually only: `raise`, `stab1`, `stab2`, `stab3`)
 ```luau
 function bpAPI.animationAPI.play(AnimationName: string, Looped: boolean, Speed: number?)
 ```
