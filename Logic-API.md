@@ -1,4 +1,4 @@
-## Introduction
+## About
 The Logic API contains all functions related to game mechanics.
 
 ## getDuo
